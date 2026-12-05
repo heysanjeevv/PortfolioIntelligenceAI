@@ -1,0 +1,35 @@
+{
+ "key": "DEMOLARGE",
+ "name": "Demo Large Cap Fund - Direct Growth (fictional)",
+ "asset_class": "equity",
+ "as_of": "2026-10-31",
+ "source": "Demo monthly portfolio disclosure (fictional)",
+ "is_demo": true,
+ "holdings": [
+  {
+   "symbol": "DEMOBANK",
+   "weight": 0.15,
+   "sector": "Financial Services"
+  },
+  {
+   "symbol": "DEMOQUAL",
+   "weight": 0.13,
+   "sector": "Fast Moving Consumer Goods"
+  },
+  {
+   "symbol": "DEMOBNK2",
+   "weight": 0.12,
+   "sector": "Financial Services"
+  },
+  {
+   "symbol": "DEMOCYCL",
+   "weight": 0.09,
+   "sector": "Metals & Mining"
+  },
+  {
+   "symbol": "DEMOPRCY",
+   "weight": 0.07,
+   "sector": "Information Technology"
+  }
+ ]
+}

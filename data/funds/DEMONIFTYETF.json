@@ -1,0 +1,20 @@
+{
+ "key": "DEMONIFTYETF",
+ "name": "Demo Nifty Index ETF (fictional)",
+ "asset_class": "equity",
+ "as_of": "2026-10-31",
+ "source": "Demo monthly portfolio disclosure (fictional)",
+ "is_demo": true,
+ "holdings": [
+  {
+   "symbol": "DEMOBANK",
+   "weight": 0.08,
+   "sector": "Financial Services"
+  },
+  {
+   "symbol": "DEMOQUAL",
+   "weight": 0.05,
+   "sector": "Fast Moving Consumer Goods"
+  }
+ ]
+}
