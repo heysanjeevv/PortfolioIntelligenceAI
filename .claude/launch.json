@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {"name": "pia", "runtimeExecutable": ".venv/bin/python", "runtimeArgs": ["-m", "pia.api.app"], "port": 8765}
+  ]
+}
