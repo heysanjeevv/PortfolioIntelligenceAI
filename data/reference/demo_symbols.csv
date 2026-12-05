@@ -1,0 +1,10 @@
+symbol,name,isin,exchange,series,industry
+DEMOQUAL,Demo Quality Consumer Ltd (fictional),,NSE,EQ,Fast Moving Consumer Goods
+DEMOBANK,Demo Private Bank Ltd (fictional),,NSE,EQ,Financial Services
+DEMOBNK2,Demo Second Bank Ltd (fictional),,NSE,EQ,Financial Services
+DEMODECL,Demo Declining Telecom Ltd (fictional),,NSE,EQ,Telecommunication
+DEMOPLDG,Demo Pledged Infra Ltd (fictional),,NSE,EQ,Construction
+DEMOCYCL,Demo Cyclical Metals Ltd (fictional),,NSE,EQ,Metals & Mining
+DEMOPRCY,Demo Pricey Tech Ltd (fictional),,NSE,EQ,Information Technology
+DEMOTHIN,Demo Thin Data Ltd (fictional),,NSE,EQ,Chemicals
+DEMOILLQ,Demo Illiquid Engineering Ltd (fictional),,NSE,EQ,Capital Goods
