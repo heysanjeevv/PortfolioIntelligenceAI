@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/uploads_secure/
+data/journal.db
+.env
+data/market/
+data/monitor/
+data/reports/
+data/journal/
+data/uploads_secure/
+.DS_Store
+*.pyc
+
+# Your own research stays on your computer. Only the fictional demo files ship.
+data/fundamentals/*
+!data/fundamentals/DEMO*.json

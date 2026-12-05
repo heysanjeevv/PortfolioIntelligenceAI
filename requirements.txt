@@ -1,0 +1,18 @@
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+numpy>=1.26
+pandas>=2.1
+openpyxl>=3.1
+pypdf>=4.0
+pillow>=10.0
+cryptography>=42.0
+pydantic>=2.5
+# local OCR for screenshots and scanned PDFs (offline, models bundled, Apache-2.0)
+rapidocr_onnxruntime>=1.4
+pypdfium2>=4.0
+# optional: Tesseract OCR (also needs the tesseract binary)
+pytesseract>=0.3.10
+# optional: Claude vision with an Anthropic API key. Not needed when Claude Code is installed:
+# AI features then use your Claude Code login (no API key).
+anthropic>=2.0
