@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio Intelligence AI</title>
+<link rel="stylesheet" href="style.css?v=4.5.4">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-market" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-5 4 4 8-8"/><path d="M14 8h6v6"/></symbol>
+  <symbol id="i-doctor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6v4H9z"/><path d="M8 5H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><path d="M9 14l2 2 4-4"/></symbol>
+  <symbol id="i-build" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l6.4 6.4"/></symbol>
+  <symbol id="i-journal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h12a4 4 0 0 1 4 4v12H8a4 4 0 0 1-4-4z"/><path d="M8 9h8M8 13h6"/></symbol>
+  <symbol id="i-radar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12l6-6"/><circle cx="12" cy="12" r="1" fill="currentColor"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+  <symbol id="i-data" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+  <symbol id="i-upload" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></symbol>
+  <symbol id="i-print" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M7 11l5 5 5-5M4 20h16"/></symbol>
+</svg>
+
+<div class="app">
+  <aside class="side">
+    <div class="logo"><div class="logo-mark">PI</div><div><b>Portfolio Intelligence</b><span>Research &amp; decision support</span></div></div>
+    <div class="navgrp">Workspace</div>
+    <button class="nav" data-mode="markets"><svg><use href="#i-market"/></svg>Markets</button>
+    <button class="nav" data-mode="doctor"><svg><use href="#i-doctor"/></svg>Portfolio Doctor</button>
+    <button class="nav" data-mode="build"><svg><use href="#i-build"/></svg>Build a portfolio</button>
+    <button class="nav" data-mode="stocks"><svg><use href="#i-market"/></svg>Stocks · Nifty 500</button>
+    <div class="navgrp">AI team</div>
+    <button class="nav" data-mode="monitor"><svg><use href="#i-radar"/></svg>Monitor<span class="nav-badge hidden" id="nav-alerts"></span></button>
+    <button class="nav" data-mode="research"><svg><use href="#i-spark"/></svg>AI research</button>
+    <div class="navgrp">System</div>
+    <button class="nav" data-mode="data"><svg><use href="#i-data"/></svg>Data &amp; sources</button>
+    <div class="side-foot">Decision support only, not investment advice. Not SEBI-registered. Nothing is ever bought or sold by this app.</div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <div class="ticker" id="ticker"><span class="faint small">Loading market data…</span></div>
+      <div class="search">
+        <svg><use href="#i-search"/></svg>
+        <input id="q" placeholder="Search NSE stocks" autocomplete="off" aria-label="Search NSE stocks">
+        <div class="search-res hidden" id="qres"></div>
+      </div>
+      <button class="btn sm ask-btn" id="btn-ask" title="Ask Claude about your plan or report"><svg><use href="#i-chat"/></svg>Ask Claude</button>
+      <div class="sync" id="sync"><span class="dot"></span><span>…</span></div>
+    </header>
+
+    <div class="content">
+
+<!-- ================= MARKETS ================= -->
+<section id="markets" class="mode">
+  <div class="page-h"><div><h1>Markets</h1><p id="mk-sub">End-of-day data from NSE and AMFI</p></div>
+    <button class="btn" id="btn-sync"><svg><use href="#i-refresh"/></svg>Sync now</button></div>
+  <div class="grid g4" id="mk-indices"></div>
+  <div class="grid g-7-5" style="margin-top:20px">
+    <div class="card"><div class="card-h"><h3>Top movers <span class="sub" id="mk-date"></span></h3><span class="small muted" id="mk-breadth"></span></div>
+      <div class="card-b flush grid g2" style="gap:0" id="mk-movers"></div></div>
+    <div class="stack">
+      <button class="mode-card" data-mode="doctor">
+        <div class="mode-ic"><svg><use href="#i-doctor"/></svg></div>
+        <h2>Analyse my existing portfolio</h2>
+        <p>Upload broker screenshots, a PDF statement, Excel or CSV. Get a health check and a hold, add, trim or exit review for every holding, with exact quantities and tax.</p>
+        <span class="go">Open Portfolio Doctor →</span>
+      </button>
+      <button class="mode-card" data-mode="build">
+        <div class="mode-ic"><svg><use href="#i-build"/></svg></div>
+        <h2>Build a new portfolio</h2>
+        <p>Budget, SIP, goals and situation in. An investment policy, a risk-appropriate allocation and an honest view of what returns to expect out.</p>
+        <span class="go">Start building →</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DOCTOR ================= -->
+<section id="doctor" class="mode hidden">
+  <div class="page-h"><div><h1>Portfolio Doctor</h1><p>Upload, confirm, then get an evidence-based review of every holding.</p></div></div>
+  <ol class="stepper" id="stepper">
+    <li data-step="1"><i>1</i>Upload</li><li data-step="2"><i>2</i>Confirm</li><li data-step="3"><i>3</i>Audit</li><li data-step="4"><i>4</i>Research</li>
+    <li data-step="5"><i>5</i>Actions</li><li data-step="6"><i>6</i>Restructure</li><li data-step="7"><i>7</i>Report</li>
+  </ol>
+
+  <div id="d-upload" class="card">
+    <div class="card-h"><h2>Upload your holdings</h2><span class="small faint">PNG · JPG · PDF · XLSX · CSV</span></div>
+    <div class="card-b">
+      <label class="drop" id="drop">
+        <input type="file" id="files" multiple accept=".png,.jpg,.jpeg,.webp,.pdf,.csv,.tsv,.txt,.xlsx,.xlsm">
+        <div class="ic"><svg><use href="#i-upload"/></svg></div>
+        <strong>Drop files here, or click to browse</strong>
+        <span>Screenshots from any broker app, contract notes, CAS / holdings PDF, Excel or CSV. Several files are fine.</span>
+        <div class="filelist" id="filelist"></div>
+      </label>
+      <div class="row" style="margin-top:16px">
+        <button id="btn-upload" class="btn primary">Read files</button>
+        <button id="btn-sample" class="btn">Try the demo portfolio</button>
+        <span class="spacer"></span>
+        <label class="check"><input type="checkbox" id="cloudocr"><span>Read screenshots with Claude <span class="faint" id="ocrnote">(your Claude Code login · image goes to Anthropic)</span></span></label>
+      </div>
+      <details class="more"><summary>Add a holding by hand</summary>
+        <form id="manual" class="form">
+          <label class="field">Stock / fund name or symbol<input name="name" required></label>
+          <label class="field">Quantity<input name="quantity" inputmode="decimal" required></label>
+          <label class="field">Average buy price<span class="prefix"><input name="avg_price" inputmode="decimal"></span></label>
+          <label class="field">Buy date <span class="hint">optional · DD/MM/YYYY</span><input name="buy_date"></label>
+          <div><button class="btn">Add holding</button></div>
+        </form>
+      </details>
+      <div class="trust">
+        <div><svg><use href="#i-shield"/></svg>Never asks for broker passwords. No trades are placed.</div>
+        <div><svg><use href="#i-shield"/></svg>Files are encrypted on this computer and deleted within 24 hours.</div>
+        <div><svg><use href="#i-shield"/></svg>Text inside your files is treated as data, never as instructions.</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="d-confirm" class="stack hidden">
+    <div class="card">
+      <div class="card-h"><h2>Check what we read</h2><div class="row small muted"><span class="tag" style="background:var(--warn-soft);color:var(--warn)">amber</span> hard to read <span class="tag" style="background:var(--down-soft);color:var(--down)">red</span> conflict</div></div>
+      <div class="card-b" id="c-top"></div>
+      <div class="tbl-wrap"><table class="t" id="confirm"></table></div>
+    </div>
+    <div class="card">
+      <div class="card-h"><h2>About you</h2><span class="small faint">Sets risk capacity and position limits</span></div>
+      <div class="card-b">
+        <div class="form">
+          <label class="field">Cash ready to invest <span class="hint">₹ · optional</span><span class="prefix"><input id="cash" inputmode="decimal" placeholder="0"></span></label>
+          <label class="field">Invest every month <span class="hint">₹ per month</span><span class="prefix"><input id="monthly" inputmode="decimal" placeholder="0"></span></label>
+          <label class="field">Age <span class="hint">years</span><input id="pd-age" inputmode="numeric" placeholder="35"></label>
+          <label class="field">Investing for <span class="hint">years</span><input id="pd-horizon_years" inputmode="decimal" placeholder="10"></label>
+          <label class="field">Monthly income <span class="hint">₹ per month</span><span class="prefix"><input id="pd-monthly_income" inputmode="decimal"></span></label>
+          <label class="field">Monthly expenses <span class="hint">₹ per month</span><span class="prefix"><input id="pd-monthly_expenses" inputmode="decimal"></span></label>
+          <label class="field">Risk tolerance
+            <select id="pd-risk_tolerance">
+              <option value="conservative">Low · avoid big falls</option>
+              <option value="moderate" selected>Medium · ups &amp; downs OK</option>
+              <option value="aggressive">High · can handle 30%+ falls</option>
+            </select></label>
+          <label class="field">Return you expect <span class="hint">% per year · optional</span><input id="pd-target_return_pct" inputmode="decimal"></label>
+        </div>
+        <details class="more"><summary>More details <span class="faint" style="font-weight:400">optional · improves accuracy</span></summary>
+          <div class="form">
+            <label class="field">Debt investments elsewhere <span class="hint">FD, PPF, bonds · ₹</span><span class="prefix"><input id="oa-debt" inputmode="decimal" placeholder="0"></span></label>
+            <label class="field">Gold elsewhere <span class="hint">₹</span><span class="prefix"><input id="oa-gold" inputmode="decimal" placeholder="0"></span></label>
+            <label class="field">Emergency fund <span class="hint">months of expenses</span><input id="pd-emergency_fund_months" inputmode="decimal"></label>
+            <label class="field">Income-tax slab <span class="hint">%</span><select id="pd-tax_slab_pct"><option>0</option><option>5</option><option>10</option><option>15</option><option>20</option><option selected>30</option></select></label>
+            <label class="field">Loans outstanding <span class="hint">₹</span><span class="prefix"><input id="pd-liabilities" inputmode="decimal" placeholder="0"></span></label>
+            <label class="field">Money needed within 12 months <span class="hint">₹</span><span class="prefix"><input id="pd-liquidity_need_12m" inputmode="decimal" placeholder="0"></span></label>
+            <label class="field">Max in one stock <span class="hint">% · optional</span><input id="pd-max_position_pct" inputmode="decimal"></label>
+          </div>
+        </details>
+        <div class="row" style="margin-top:20px">
+          <button id="btn-analyze" class="btn primary">Analyse my portfolio</button>
+          <button id="btn-confirm-all" class="btn">All remaining values are correct</button>
+          <span class="spacer"></span>
+          <button id="btn-delete" class="btn danger">Delete my uploads</button>
+        </div>
+        <div id="analyze-msg" class="small down" style="margin-top:10px"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="d-results" class="stack hidden" style="margin-top:20px"></div>
+</section>
+
+<!-- ================= BUILD ================= -->
+<section id="build" class="mode hidden">
+  <div class="page-h"><div><h1>Build a portfolio</h1><p>Eight quick answers. You get an allocation inside your risk capacity and an honest view of what to expect.</p></div></div>
+  <div class="card">
+    <div class="card-b">
+      <h3 class="sec">Your money</h3>
+      <div class="form">
+        <label class="field">Invest now <span class="hint">one-time amount</span><span class="prefix"><input id="b-initial" inputmode="decimal" placeholder="5,00,000"></span></label>
+        <label class="field">Invest every month <span class="hint">SIP · ₹ per month</span><span class="prefix"><input id="b-monthly" inputmode="decimal" placeholder="20,000"></span></label>
+        <label class="field">For how long <span class="hint">years</span><input id="pb-horizon_years" inputmode="decimal" placeholder="10"></label>
+        <label class="field">Return you expect <span class="hint">% per year · optional</span><input id="pb-target_return_pct" inputmode="decimal" placeholder="12"></label>
+      </div>
+      <h3 class="sec">About you</h3>
+      <div class="form">
+        <label class="field">Age <span class="hint">years</span><input id="pb-age" inputmode="numeric" placeholder="35"></label>
+        <label class="field">Monthly income <span class="hint">take-home · ₹ per month</span><span class="prefix"><input id="pb-monthly_income" inputmode="decimal" placeholder="1,00,000"></span></label>
+        <label class="field">Monthly expenses <span class="hint">incl. EMIs · ₹ per month</span><span class="prefix"><input id="pb-monthly_expenses" inputmode="decimal" placeholder="60,000"></span></label>
+        <label class="field">Risk tolerance
+          <select id="pb-risk_tolerance">
+            <option value="conservative">Low · avoid big falls</option>
+            <option value="moderate" selected>Medium · ups &amp; downs OK</option>
+            <option value="aggressive">High · can handle 30%+ falls</option>
+          </select></label>
+      </div>
+      <div class="form" style="margin-top:12px">
+        <label class="field">Stock strategy <span class="hint">for the direct-stocks part</span>
+          <select id="b-strategy"><option value="quality">Quality · strong, steady businesses</option><option value="value">Value · good businesses at lower prices</option><option value="growth">Growth · fastest-growing, sensibly priced</option><option value="low_volatility">Low volatility · steadier prices</option></select></label>
+      </div>
+      <details class="more"><summary>Add a goal <span class="faint" style="font-weight:400">optional</span></summary>
+        <div class="form">
+          <label class="field">Goal name<input id="b-goal" placeholder="e.g. House, Retirement"></label>
+          <label class="field">Goal amount <span class="hint">in today's ₹</span><span class="prefix"><input id="b-goalamt" inputmode="decimal" placeholder="50,00,000"></span></label>
+          <label class="field">Needed in <span class="hint">years · blank = same as duration</span><input id="b-goalyrs" inputmode="decimal"></label>
+        </div>
+      </details>
+      <div class="row" style="margin-top:20px">
+        <button id="btn-build" class="btn primary">Create my plan</button>
+        <label class="check"><input type="checkbox" id="b-useexisting"><span>Count holdings I confirmed in Portfolio Doctor</span></label>
+      </div>
+      <div id="b-msg" class="small down" style="margin-top:10px"></div>
+    </div>
+  </div>
+  <div id="b-results" class="stack" style="margin-top:20px"></div>
+</section>
+
+<!-- ================= STOCKS ================= -->
+<section id="stocks" class="mode hidden">
+  <div class="page-h"><div><h1>Stocks · Nifty 500</h1><p id="st-sub">Every company in the Nifty 500, scanned after each market sync.</p></div></div>
+  <div class="grid g4" id="st-kpis"></div>
+  <div class="card" style="margin-top:20px" id="st-journal"></div>
+  <div class="card" style="margin-top:20px">
+    <div class="card-h"><div class="row" style="gap:8px">
+      <input id="st-q" class="inp" style="height:34px;width:200px" placeholder="Search company">
+      <select id="st-tier" class="inp" style="height:34px"><option value="">All of Nifty 500</option><option>Nifty 50</option><option>Nifty 100</option></select>
+      <select id="st-status" class="inp" style="height:34px"><option value="">Any research status</option><option value="passes">Passes all checks</option><option value="researched">Researched</option><option value="pending">Research pending</option></select>
+      <select id="st-ind" class="inp" style="height:34px"><option value="">All industries</option></select></div>
+      <button class="btn sm" id="st-research"><svg><use href="#i-spark"/></svg>Research next 10 with AI</button></div>
+    <div class="tbl-wrap" id="st-table"></div>
+    <div class="card-b xs faint" style="border-top:1px solid var(--line)" id="st-note"></div>
+  </div>
+</section>
+
+<!-- ================= RESEARCH REPORT (opened from a stock) ================= -->
+<section id="report" class="mode hidden"><div id="rp-root"></div></section>
+
+<!-- ================= MONITOR ================= -->
+<section id="monitor" class="mode hidden">
+  <div class="page-h"><div><h1>Monitor</h1><p>Your AI team watches the market, news, results, annual reports and funds for your saved portfolio.</p></div>
+    <div class="row" id="mon-controls"></div></div>
+  <div id="mon-top" class="stack"></div>
+  <h3 class="sec" style="margin-top:24px">The team</h3>
+  <div class="grid g3" id="mon-agents"></div>
+  <div class="card" style="margin-top:20px">
+    <div class="card-h"><h2>Findings</h2><div class="row" style="gap:6px" id="mon-filters"></div></div>
+    <div id="mon-feed"></div>
+  </div>
+</section>
+
+<!-- ================= AI RESEARCH ================= -->
+<section id="research" class="mode hidden">
+  <div class="page-h"><div><h1>AI research</h1><p>Claude collects 5-year financials, governance and thesis points from public sources. Python checks every number before it is used.</p></div></div>
+  <div class="card">
+    <div class="card-b">
+      <div class="row">
+        <label class="field" style="flex:1;min-width:260px;margin:0">NSE symbols <span class="hint">comma-separated · up to 10</span><input id="r-syms" placeholder="HDFCBANK, INFY, ITC"></label>
+        <button class="btn primary" id="btn-research" style="align-self:flex-end"><svg><use href="#i-spark"/></svg>Research with Claude</button>
+      </div>
+      <p class="xs faint" style="margin:10px 0 0" id="r-ai-note"></p>
+    </div>
+    <div id="r-jobs"></div>
+  </div>
+  <div class="card" style="margin-top:20px">
+    <div class="card-h"><h2>Company data on file</h2><span class="small faint">Click a row to check the numbers and sources</span></div>
+    <div class="tbl-wrap" id="r-files"></div>
+  </div>
+</section>
+
+<!-- ================= DATA ================= -->
+<section id="data" class="mode hidden">
+  <div class="page-h"><div><h1>Data &amp; sources</h1><p>Where every number comes from, and how fresh it is.</p></div></div>
+  <div class="grid g2" id="data-body"></div>
+</section>
+
+    </div>
+  </div>
+</div>
+
+<div id="drawer-root"></div>
+<div class="toasts" id="toasts"></div>
+<div class="tip hidden" id="tip"></div>
+<script src="app.js?v=4.5.4"></script>
+</body>
+</html>
