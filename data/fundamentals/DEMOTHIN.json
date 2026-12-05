@@ -1,0 +1,26 @@
+{
+ "symbol": "DEMOTHIN",
+ "name": "Demo Thin Data Ltd (fictional)",
+ "sector": "Chemicals",
+ "template": "industrial",
+ "market_cap_cr": 2500,
+ "annual": [
+  {
+   "fy": "FY2026",
+   "revenue": 900,
+   "pat": 60,
+   "equity": 700,
+   "shares": 10
+  }
+ ],
+ "governance": {},
+ "valuation": {},
+ "sources": [
+  {
+   "name": "Demo dataset (fictional)",
+   "url": null
+  }
+ ],
+ "as_of": "2026-11-15",
+ "is_demo": true
+}

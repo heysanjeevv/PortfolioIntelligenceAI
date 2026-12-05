@@ -1,0 +1,122 @@
+{
+ "symbol": "DEMOPRCY",
+ "name": "Demo Pricey Tech Ltd (fictional)",
+ "sector": "Information Technology",
+ "template": "industrial",
+ "market_cap_cr": 30000,
+ "annual": [
+  {
+   "fy": "FY2019",
+   "revenue": 1500,
+   "ebit": 225.0,
+   "pat": 168.8,
+   "cfo": 160.3,
+   "capex": 45.0,
+   "debt": 100,
+   "equity": 1800,
+   "interest": 4.5,
+   "shares": 20
+  },
+  {
+   "fy": "FY2020",
+   "revenue": 1710.0,
+   "ebit": 239.4,
+   "pat": 179.6,
+   "cfo": 170.6,
+   "capex": 51.3,
+   "debt": 100,
+   "equity": 2016.0,
+   "interest": 4.8,
+   "shares": 20
+  },
+  {
+   "fy": "FY2021",
+   "revenue": 1949.4,
+   "ebit": 311.9,
+   "pat": 233.9,
+   "cfo": 222.2,
+   "capex": 58.5,
+   "debt": 100,
+   "equity": 2257.9,
+   "interest": 6.2,
+   "shares": 20
+  },
+  {
+   "fy": "FY2022",
+   "revenue": 2222.3,
+   "ebit": 288.9,
+   "pat": 216.7,
+   "cfo": 205.8,
+   "capex": 66.7,
+   "debt": 100,
+   "equity": 2528.9,
+   "interest": 5.8,
+   "shares": 20
+  },
+  {
+   "fy": "FY2023",
+   "revenue": 2533.4,
+   "ebit": 380.0,
+   "pat": 285.0,
+   "cfo": 270.8,
+   "capex": 76.0,
+   "debt": 100,
+   "equity": 2832.3,
+   "interest": 7.6,
+   "shares": 20
+  },
+  {
+   "fy": "FY2024",
+   "revenue": 2888.1,
+   "ebit": 346.6,
+   "pat": 259.9,
+   "cfo": 246.9,
+   "capex": 86.6,
+   "debt": 100,
+   "equity": 3172.2,
+   "interest": 6.9,
+   "shares": 20
+  },
+  {
+   "fy": "FY2025",
+   "revenue": 3292.5,
+   "ebit": 526.8,
+   "pat": 395.1,
+   "cfo": 375.3,
+   "capex": 98.8,
+   "debt": 100,
+   "equity": 3552.9,
+   "interest": 10.5,
+   "shares": 20
+  },
+  {
+   "fy": "FY2026",
+   "revenue": 3753.4,
+   "ebit": 563.0,
+   "pat": 422.3,
+   "cfo": 401.1,
+   "capex": 112.6,
+   "debt": 100,
+   "equity": 3979.2,
+   "interest": 11.3,
+   "shares": 20
+  }
+ ],
+ "governance": {
+  "promoter_holding_pct": 45.0,
+  "promoter_pledge_pct": 0.0,
+  "auditor_qualification": false
+ },
+ "valuation": {
+  "sector_median_pe": 30,
+  "own_5y_median_pe": 35
+ },
+ "sources": [
+  {
+   "name": "Demo dataset (fictional)",
+   "url": null
+  }
+ ],
+ "as_of": "2026-11-15",
+ "is_demo": true
+}

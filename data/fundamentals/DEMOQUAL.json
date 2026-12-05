@@ -1,0 +1,125 @@
+{
+ "symbol": "DEMOQUAL",
+ "name": "Demo Quality Consumer Ltd (fictional)",
+ "sector": "Fast Moving Consumer Goods",
+ "template": "industrial",
+ "market_cap_cr": 69000,
+ "annual": [
+  {
+   "fy": "FY2019",
+   "revenue": 5000,
+   "ebit": 1200.0,
+   "pat": 912.0,
+   "cfo": 957.6,
+   "capex": 200.0,
+   "debt": 0,
+   "equity": 4000,
+   "interest": 0,
+   "shares": 100
+  },
+  {
+   "fy": "FY2020",
+   "revenue": 5600.0,
+   "ebit": 1344.0,
+   "pat": 1021.4,
+   "cfo": 1072.5,
+   "capex": 224.0,
+   "debt": 0,
+   "equity": 4400.0,
+   "interest": 0,
+   "shares": 100
+  },
+  {
+   "fy": "FY2021",
+   "revenue": 6272.0,
+   "ebit": 1505.3,
+   "pat": 1144.0,
+   "cfo": 1201.2,
+   "capex": 250.9,
+   "debt": 0,
+   "equity": 4840.0,
+   "interest": 0,
+   "shares": 100
+  },
+  {
+   "fy": "FY2022",
+   "revenue": 7024.6,
+   "ebit": 1685.9,
+   "pat": 1281.3,
+   "cfo": 1345.4,
+   "capex": 281.0,
+   "debt": 0,
+   "equity": 5324.0,
+   "interest": 0,
+   "shares": 100
+  },
+  {
+   "fy": "FY2023",
+   "revenue": 7867.6,
+   "ebit": 1888.2,
+   "pat": 1435.0,
+   "cfo": 1506.8,
+   "capex": 314.7,
+   "debt": 0,
+   "equity": 5856.4,
+   "interest": 0,
+   "shares": 100
+  },
+  {
+   "fy": "FY2024",
+   "revenue": 8811.7,
+   "ebit": 2114.8,
+   "pat": 1607.3,
+   "cfo": 1687.6,
+   "capex": 352.5,
+   "debt": 0,
+   "equity": 6442.0,
+   "interest": 0,
+   "shares": 100
+  },
+  {
+   "fy": "FY2025",
+   "revenue": 9869.1,
+   "ebit": 2368.6,
+   "pat": 1800.1,
+   "cfo": 1890.1,
+   "capex": 394.8,
+   "debt": 0,
+   "equity": 7086.2,
+   "interest": 0,
+   "shares": 100
+  },
+  {
+   "fy": "FY2026",
+   "revenue": 11053.4,
+   "ebit": 2652.8,
+   "pat": 2016.1,
+   "cfo": 2116.9,
+   "capex": 442.1,
+   "debt": 0,
+   "equity": 7794.9,
+   "interest": 0,
+   "shares": 100
+  }
+ ],
+ "governance": {
+  "promoter_holding_pct": 62.0,
+  "promoter_holding_pct_1y_ago": 62.1,
+  "promoter_pledge_pct": 0.0,
+  "auditor_qualification": false,
+  "related_party_concern": false,
+  "regulatory_action": false
+ },
+ "valuation": {
+  "sector_median_pe": 45,
+  "own_5y_median_pe": 50
+ },
+ "sources": [
+  {
+   "name": "Demo dataset (fictional)",
+   "url": null
+  }
+ ],
+ "as_of": "2026-11-15",
+ "is_demo": true
+}

@@ -1,0 +1,124 @@
+{
+ "symbol": "DEMOPLDG",
+ "name": "Demo Pledged Infra Ltd (fictional)",
+ "sector": "Construction",
+ "template": "industrial",
+ "market_cap_cr": 7000,
+ "annual": [
+  {
+   "fy": "FY2019",
+   "revenue": 3000,
+   "ebit": 480.0,
+   "pat": 288.0,
+   "cfo": 172.8,
+   "capex": 240.0,
+   "debt": 2500,
+   "equity": 3000,
+   "interest": 120.0,
+   "shares": 50
+  },
+  {
+   "fy": "FY2020",
+   "revenue": 3450.0,
+   "ebit": 552.0,
+   "pat": 331.2,
+   "cfo": 198.7,
+   "capex": 276.0,
+   "debt": 2800.0,
+   "equity": 3300.0,
+   "interest": 138.0,
+   "shares": 50
+  },
+  {
+   "fy": "FY2021",
+   "revenue": 3967.5,
+   "ebit": 634.8,
+   "pat": 380.9,
+   "cfo": 228.5,
+   "capex": 317.4,
+   "debt": 3136.0,
+   "equity": 3630.0,
+   "interest": 158.7,
+   "shares": 50
+  },
+  {
+   "fy": "FY2022",
+   "revenue": 4562.6,
+   "ebit": 730.0,
+   "pat": 438.0,
+   "cfo": 262.8,
+   "capex": 365.0,
+   "debt": 3512.3,
+   "equity": 3993.0,
+   "interest": 182.5,
+   "shares": 50
+  },
+  {
+   "fy": "FY2023",
+   "revenue": 5247.0,
+   "ebit": 839.5,
+   "pat": 503.7,
+   "cfo": 302.2,
+   "capex": 419.8,
+   "debt": 3933.8,
+   "equity": 4392.3,
+   "interest": 209.9,
+   "shares": 50
+  },
+  {
+   "fy": "FY2024",
+   "revenue": 6034.1,
+   "ebit": 965.5,
+   "pat": 579.3,
+   "cfo": 347.6,
+   "capex": 482.7,
+   "debt": 4405.9,
+   "equity": 4831.5,
+   "interest": 241.4,
+   "shares": 50
+  },
+  {
+   "fy": "FY2025",
+   "revenue": 6939.2,
+   "ebit": 1110.3,
+   "pat": 666.2,
+   "cfo": 399.7,
+   "capex": 555.1,
+   "debt": 4934.6,
+   "equity": 5314.7,
+   "interest": 277.6,
+   "shares": 50
+  },
+  {
+   "fy": "FY2026",
+   "revenue": 7980.1,
+   "ebit": 1276.8,
+   "pat": 766.1,
+   "cfo": 459.7,
+   "capex": 638.4,
+   "debt": 5526.7,
+   "equity": 5846.2,
+   "interest": 319.2,
+   "shares": 50
+  }
+ ],
+ "governance": {
+  "promoter_holding_pct": 55.0,
+  "promoter_holding_pct_1y_ago": 63.0,
+  "promoter_pledge_pct": 42.0,
+  "auditor_qualification": true,
+  "related_party_concern": true
+ },
+ "valuation": {
+  "sector_median_pe": 22,
+  "own_5y_median_pe": 20
+ },
+ "sources": [
+  {
+   "name": "Demo dataset (fictional)",
+   "url": null
+  }
+ ],
+ "as_of": "2026-11-15",
+ "is_demo": true
+}

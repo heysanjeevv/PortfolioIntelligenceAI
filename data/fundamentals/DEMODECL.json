@@ -1,0 +1,123 @@
+{
+ "symbol": "DEMODECL",
+ "name": "Demo Declining Telecom Ltd (fictional)",
+ "sector": "Telecommunication",
+ "template": "industrial",
+ "market_cap_cr": 9000,
+ "annual": [
+  {
+   "fy": "FY2019",
+   "revenue": 9000,
+   "ebit": 1620.0,
+   "pat": 972.0,
+   "cfo": 1166.4,
+   "capex": 900.0,
+   "debt": 6000,
+   "equity": 9000,
+   "interest": 567.0,
+   "shares": 200
+  },
+  {
+   "fy": "FY2020",
+   "revenue": 9500,
+   "ebit": 1710.0,
+   "pat": 1026.0,
+   "cfo": 1128.6,
+   "capex": 950.0,
+   "debt": 6200,
+   "equity": 9300,
+   "interest": 598.5,
+   "shares": 200
+  },
+  {
+   "fy": "FY2021",
+   "revenue": 9900,
+   "ebit": 1683.0,
+   "pat": 1009.8,
+   "cfo": 1009.8,
+   "capex": 990.0,
+   "debt": 6500,
+   "equity": 9500,
+   "interest": 589.1,
+   "shares": 200
+  },
+  {
+   "fy": "FY2022",
+   "revenue": 10100,
+   "ebit": 1616.0,
+   "pat": 969.6,
+   "cfo": 969.6,
+   "capex": 1010.0,
+   "debt": 7000,
+   "equity": 9600,
+   "interest": 565.6,
+   "shares": 200
+  },
+  {
+   "fy": "FY2023",
+   "revenue": 10000,
+   "ebit": 1500.0,
+   "pat": 900.0,
+   "cfo": 810.0,
+   "capex": 1000.0,
+   "debt": 7600,
+   "equity": 9600,
+   "interest": 525.0,
+   "shares": 200
+  },
+  {
+   "fy": "FY2024",
+   "revenue": 9200,
+   "ebit": 1012.0,
+   "pat": 607.2,
+   "cfo": 425.0,
+   "capex": 920.0,
+   "debt": 8800,
+   "equity": 9300,
+   "interest": 354.2,
+   "shares": 200
+  },
+  {
+   "fy": "FY2025",
+   "revenue": 8300,
+   "ebit": 664.0,
+   "pat": 398.4,
+   "cfo": 159.4,
+   "capex": 830.0,
+   "debt": 10500,
+   "equity": 8800,
+   "interest": 232.4,
+   "shares": 200
+  },
+  {
+   "fy": "FY2026",
+   "revenue": 7400,
+   "ebit": 370.0,
+   "pat": 222.0,
+   "cfo": -66.6,
+   "capex": 740.0,
+   "debt": 12500,
+   "equity": 8000,
+   "interest": 129.5,
+   "shares": 200
+  }
+ ],
+ "governance": {
+  "promoter_holding_pct": 48.0,
+  "promoter_holding_pct_1y_ago": 50.0,
+  "promoter_pledge_pct": 3.0,
+  "auditor_qualification": false
+ },
+ "valuation": {
+  "sector_median_pe": 18,
+  "own_5y_median_pe": 15
+ },
+ "sources": [
+  {
+   "name": "Demo dataset (fictional)",
+   "url": null
+  }
+ ],
+ "as_of": "2026-11-15",
+ "is_demo": true
+}

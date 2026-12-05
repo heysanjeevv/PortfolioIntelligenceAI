@@ -1,0 +1,114 @@
+{
+ "symbol": "DEMOBANK",
+ "name": "Demo Private Bank Ltd (fictional)",
+ "sector": "Financial Services",
+ "template": "bank",
+ "market_cap_cr": 48000,
+ "annual": [
+  {
+   "fy": "FY2019",
+   "revenue": 8000,
+   "pat": 2560.0,
+   "equity": 16000,
+   "total_assets": 144000,
+   "gnpa_pct": 3.1,
+   "car_pct": 17.5,
+   "nim_pct": 4.1,
+   "shares": 100
+  },
+  {
+   "fy": "FY2020",
+   "revenue": 9200.0,
+   "pat": 2944.0,
+   "equity": 18400.0,
+   "total_assets": 165600.0,
+   "gnpa_pct": 2.9,
+   "car_pct": 17.5,
+   "nim_pct": 4.1,
+   "shares": 100
+  },
+  {
+   "fy": "FY2021",
+   "revenue": 10580.0,
+   "pat": 3385.6,
+   "equity": 21160.0,
+   "total_assets": 190440.0,
+   "gnpa_pct": 2.6,
+   "car_pct": 17.5,
+   "nim_pct": 4.1,
+   "shares": 100
+  },
+  {
+   "fy": "FY2022",
+   "revenue": 12167.0,
+   "pat": 3893.4,
+   "equity": 24334.0,
+   "total_assets": 219006.0,
+   "gnpa_pct": 2.4,
+   "car_pct": 17.5,
+   "nim_pct": 4.1,
+   "shares": 100
+  },
+  {
+   "fy": "FY2023",
+   "revenue": 13992.0,
+   "pat": 4477.5,
+   "equity": 27984.1,
+   "total_assets": 251856.9,
+   "gnpa_pct": 2.2,
+   "car_pct": 17.5,
+   "nim_pct": 4.1,
+   "shares": 100
+  },
+  {
+   "fy": "FY2024",
+   "revenue": 16090.9,
+   "pat": 5149.1,
+   "equity": 32181.7,
+   "total_assets": 289635.4,
+   "gnpa_pct": 2.0,
+   "car_pct": 17.5,
+   "nim_pct": 4.1,
+   "shares": 100
+  },
+  {
+   "fy": "FY2025",
+   "revenue": 18504.5,
+   "pat": 5921.4,
+   "equity": 37009.0,
+   "total_assets": 333080.8,
+   "gnpa_pct": 1.9,
+   "car_pct": 17.5,
+   "nim_pct": 4.1,
+   "shares": 100
+  },
+  {
+   "fy": "FY2026",
+   "revenue": 21280.2,
+   "pat": 6809.7,
+   "equity": 42560.3,
+   "total_assets": 383042.9,
+   "gnpa_pct": 1.8,
+   "car_pct": 17.5,
+   "nim_pct": 4.1,
+   "shares": 100
+  }
+ ],
+ "governance": {
+  "promoter_holding_pct": 30.0,
+  "promoter_pledge_pct": 0.0,
+  "auditor_qualification": false,
+  "regulatory_action": false
+ },
+ "valuation": {
+  "sector_median_pb": 2.2
+ },
+ "sources": [
+  {
+   "name": "Demo dataset (fictional)",
+   "url": null
+  }
+ ],
+ "as_of": "2026-11-15",
+ "is_demo": true
+}

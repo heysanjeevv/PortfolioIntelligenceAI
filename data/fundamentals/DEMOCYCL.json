@@ -1,0 +1,123 @@
+{
+ "symbol": "DEMOCYCL",
+ "name": "Demo Cyclical Metals Ltd (fictional)",
+ "sector": "Metals & Mining",
+ "template": "industrial",
+ "market_cap_cr": 40000,
+ "annual": [
+  {
+   "fy": "FY2019",
+   "revenue": 10000,
+   "ebit": 2000.0,
+   "pat": 1400.0,
+   "cfo": 1540.0,
+   "capex": 500.0,
+   "debt": 1000,
+   "equity": 12000,
+   "interest": 40.0,
+   "shares": 100
+  },
+  {
+   "fy": "FY2020",
+   "revenue": 11000,
+   "ebit": 2310.0,
+   "pat": 1617.0,
+   "cfo": 1778.7,
+   "capex": 550.0,
+   "debt": 1000,
+   "equity": 13320.0,
+   "interest": 46.2,
+   "shares": 100
+  },
+  {
+   "fy": "FY2021",
+   "revenue": 12300,
+   "ebit": 2460.0,
+   "pat": 1722.0,
+   "cfo": 1894.2,
+   "capex": 615.0,
+   "debt": 1000,
+   "equity": 14785.2,
+   "interest": 49.2,
+   "shares": 100
+  },
+  {
+   "fy": "FY2022",
+   "revenue": 13500,
+   "ebit": 2835.0,
+   "pat": 1984.5,
+   "cfo": 2182.9,
+   "capex": 675.0,
+   "debt": 1000,
+   "equity": 16411.6,
+   "interest": 56.7,
+   "shares": 100
+  },
+  {
+   "fy": "FY2023",
+   "revenue": 14800,
+   "ebit": 3256.0,
+   "pat": 2279.2,
+   "cfo": 2507.1,
+   "capex": 740.0,
+   "debt": 1000,
+   "equity": 18216.8,
+   "interest": 65.1,
+   "shares": 100
+  },
+  {
+   "fy": "FY2024",
+   "revenue": 16300,
+   "ebit": 3423.0,
+   "pat": 2396.1,
+   "cfo": 2635.7,
+   "capex": 815.0,
+   "debt": 1000,
+   "equity": 20220.7,
+   "interest": 68.5,
+   "shares": 100
+  },
+  {
+   "fy": "FY2025",
+   "revenue": 17900,
+   "ebit": 3938.0,
+   "pat": 2756.6,
+   "cfo": 3032.3,
+   "capex": 895.0,
+   "debt": 1000,
+   "equity": 22445.0,
+   "interest": 78.8,
+   "shares": 100
+  },
+  {
+   "fy": "FY2026",
+   "revenue": 17000,
+   "ebit": 2975.0,
+   "pat": 2082.5,
+   "cfo": 2290.8,
+   "capex": 850.0,
+   "debt": 1000,
+   "equity": 24913.9,
+   "interest": 59.5,
+   "shares": 100
+  }
+ ],
+ "governance": {
+  "promoter_holding_pct": 58.0,
+  "promoter_holding_pct_1y_ago": 58.0,
+  "promoter_pledge_pct": 0.0,
+  "auditor_qualification": false
+ },
+ "valuation": {
+  "sector_median_pe": 14,
+  "own_5y_median_pe": 16
+ },
+ "sources": [
+  {
+   "name": "Demo dataset (fictional)",
+   "url": null
+  }
+ ],
+ "as_of": "2026-11-15",
+ "is_demo": true
+}

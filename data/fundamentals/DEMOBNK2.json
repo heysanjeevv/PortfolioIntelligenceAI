@@ -1,0 +1,111 @@
+{
+ "symbol": "DEMOBNK2",
+ "name": "Demo Second Bank Ltd (fictional)",
+ "sector": "Financial Services",
+ "template": "bank",
+ "market_cap_cr": 30000,
+ "annual": [
+  {
+   "fy": "FY2019",
+   "revenue": 6000,
+   "pat": 1200.0,
+   "equity": 14000,
+   "total_assets": 140000,
+   "gnpa_pct": 3.0,
+   "car_pct": 15.5,
+   "nim_pct": 3.6,
+   "shares": 100
+  },
+  {
+   "fy": "FY2020",
+   "revenue": 6660.0,
+   "pat": 1332.0,
+   "equity": 15400.0,
+   "total_assets": 154000.0,
+   "gnpa_pct": 3.0,
+   "car_pct": 15.5,
+   "nim_pct": 3.6,
+   "shares": 100
+  },
+  {
+   "fy": "FY2021",
+   "revenue": 7392.6,
+   "pat": 1478.5,
+   "equity": 16940.0,
+   "total_assets": 169400.0,
+   "gnpa_pct": 3.0,
+   "car_pct": 15.5,
+   "nim_pct": 3.6,
+   "shares": 100
+  },
+  {
+   "fy": "FY2022",
+   "revenue": 8205.8,
+   "pat": 1641.2,
+   "equity": 18634.0,
+   "total_assets": 186340.0,
+   "gnpa_pct": 3.0,
+   "car_pct": 15.5,
+   "nim_pct": 3.6,
+   "shares": 100
+  },
+  {
+   "fy": "FY2023",
+   "revenue": 9108.4,
+   "pat": 1821.7,
+   "equity": 20497.4,
+   "total_assets": 204974.0,
+   "gnpa_pct": 3.0,
+   "car_pct": 15.5,
+   "nim_pct": 3.6,
+   "shares": 100
+  },
+  {
+   "fy": "FY2024",
+   "revenue": 10110.3,
+   "pat": 2022.1,
+   "equity": 22547.1,
+   "total_assets": 225471.4,
+   "gnpa_pct": 3.0,
+   "car_pct": 15.5,
+   "nim_pct": 3.6,
+   "shares": 100
+  },
+  {
+   "fy": "FY2025",
+   "revenue": 11222.5,
+   "pat": 2244.5,
+   "equity": 24801.9,
+   "total_assets": 248018.5,
+   "gnpa_pct": 3.0,
+   "car_pct": 15.5,
+   "nim_pct": 3.6,
+   "shares": 100
+  },
+  {
+   "fy": "FY2026",
+   "revenue": 12457.0,
+   "pat": 2491.4,
+   "equity": 27282.0,
+   "total_assets": 272820.4,
+   "gnpa_pct": 3.0,
+   "car_pct": 15.5,
+   "nim_pct": 3.6,
+   "shares": 100
+  }
+ ],
+ "governance": {
+  "promoter_holding_pct": 0.0,
+  "promoter_pledge_pct": 0.0,
+  "auditor_qualification": false
+ },
+ "valuation": {},
+ "sources": [
+  {
+   "name": "Demo dataset (fictional)",
+   "url": null
+  }
+ ],
+ "as_of": "2026-11-15",
+ "is_demo": true
+}

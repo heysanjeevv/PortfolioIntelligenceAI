@@ -1,0 +1,122 @@
+{
+ "symbol": "DEMOILLQ",
+ "name": "Demo Illiquid Engineering Ltd (fictional)",
+ "sector": "Capital Goods",
+ "template": "industrial",
+ "market_cap_cr": 900,
+ "annual": [
+  {
+   "fy": "FY2019",
+   "revenue": 500,
+   "ebit": 65.0,
+   "pat": 45.5,
+   "cfo": 41.0,
+   "capex": 25.0,
+   "debt": 100,
+   "equity": 400,
+   "interest": 1.3,
+   "shares": 10
+  },
+  {
+   "fy": "FY2020",
+   "revenue": 550.0,
+   "ebit": 71.5,
+   "pat": 50.0,
+   "cfo": 45.0,
+   "capex": 27.5,
+   "debt": 100,
+   "equity": 436.0,
+   "interest": 1.4,
+   "shares": 10
+  },
+  {
+   "fy": "FY2021",
+   "revenue": 605.0,
+   "ebit": 78.7,
+   "pat": 55.1,
+   "cfo": 49.5,
+   "capex": 30.2,
+   "debt": 100,
+   "equity": 475.2,
+   "interest": 1.6,
+   "shares": 10
+  },
+  {
+   "fy": "FY2022",
+   "revenue": 665.5,
+   "ebit": 86.5,
+   "pat": 60.6,
+   "cfo": 54.5,
+   "capex": 33.3,
+   "debt": 100,
+   "equity": 518.0,
+   "interest": 1.7,
+   "shares": 10
+  },
+  {
+   "fy": "FY2023",
+   "revenue": 732.1,
+   "ebit": 95.2,
+   "pat": 66.6,
+   "cfo": 60.0,
+   "capex": 36.6,
+   "debt": 100,
+   "equity": 564.6,
+   "interest": 1.9,
+   "shares": 10
+  },
+  {
+   "fy": "FY2024",
+   "revenue": 805.3,
+   "ebit": 104.7,
+   "pat": 73.3,
+   "cfo": 66.0,
+   "capex": 40.3,
+   "debt": 100,
+   "equity": 615.4,
+   "interest": 2.1,
+   "shares": 10
+  },
+  {
+   "fy": "FY2025",
+   "revenue": 885.8,
+   "ebit": 115.2,
+   "pat": 80.6,
+   "cfo": 72.5,
+   "capex": 44.3,
+   "debt": 100,
+   "equity": 670.8,
+   "interest": 2.3,
+   "shares": 10
+  },
+  {
+   "fy": "FY2026",
+   "revenue": 974.4,
+   "ebit": 126.7,
+   "pat": 88.7,
+   "cfo": 79.8,
+   "capex": 48.7,
+   "debt": 100,
+   "equity": 731.2,
+   "interest": 2.5,
+   "shares": 10
+  }
+ ],
+ "governance": {
+  "promoter_holding_pct": 70.0,
+  "promoter_pledge_pct": 0.0,
+  "auditor_qualification": false
+ },
+ "valuation": {
+  "sector_median_pe": 25,
+  "own_5y_median_pe": 22
+ },
+ "sources": [
+  {
+   "name": "Demo dataset (fictional)",
+   "url": null
+  }
+ ],
+ "as_of": "2026-11-15",
+ "is_demo": true
+}
